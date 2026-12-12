@@ -1,0 +1,33 @@
+stratavac — notice
+
+1. Trademarks and affiliation
+
+"StrataVac", "DigiVac", and "StrataCapture" are names/trademarks of their
+respective owners. This is a community, clean-room-style reimplementation
+written for interoperability. It is not affiliated with, sponsored by, or
+endorsed by DigiVac, Accustrata, or AccuStandard, and no vendor logo,
+screenshot, or other brand asset is included in this repository.
+
+2. Origin of this code
+
+This package was written from scratch in Python from observed protocol
+behaviour: bytecode analysis (`javap -c -p` dumps) of vendor software and
+the author's prior DigiHash Python driver (STRATAVAC.py). No vendor source
+code, binary, firmware, or asset is included in or shipped with this
+repository. Protocol constants reproduced here (command tags, framing
+bytes, baud rate) are observed facts about the wire protocol, recorded in
+`docs/protocol.md` with per-item evidence citations. Vendor artefacts
+captured during analysis (jars, classes, decompiler dumps, extracted
+strings) are deliberately excluded from this repository; see `.gitignore`.
+
+3. Licence
+
+The code and documentation in this repository are licensed under the MIT
+Licence; see the `LICENSE` file. Protocol facts are not claimed as
+copyrighted expression.
+
+4. Legal
+
+This notice is not legal advice. If you distribute this software, review
+your own obligations (including any trademark, patent, or export-control
+considerations in your jurisdiction) before doing so.
